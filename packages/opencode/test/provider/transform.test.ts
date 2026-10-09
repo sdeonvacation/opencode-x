@@ -4,7 +4,7 @@ import { ProviderTransform } from "../../src/provider/transform"
 import { LLMRequestPrep } from "../../src/session/llm/request"
 import { ModelID, ProviderID } from "../../src/provider/schema"
 
-const OUTPUT_TOKEN_MAX = 64000
+const OUTPUT_TOKEN_MAX = 128000
 
 describe("ProviderTransform.options - setCacheKey", () => {
   const sessionID = "test-session-123"
@@ -4421,10 +4421,10 @@ describe("ProviderTransform.maxOutputTokens - default cap", () => {
       limit: { context: 1_000_000, output },
     }) as any
 
-  test("uses the raised 64000 default when the model allows more", () => {
-    expect(OUTPUT_TOKEN_MAX).toBe(64_000)
+  test("uses the raised 128000 default when the model allows more", () => {
+    expect(OUTPUT_TOKEN_MAX).toBe(128_000)
     expect(ProviderTransform.OUTPUT_TOKEN_MAX).toBe(OUTPUT_TOKEN_MAX)
-    expect(ProviderTransform.maxOutputTokens(model(384_000))).toBe(64_000)
+    expect(ProviderTransform.maxOutputTokens(model(384_000))).toBe(128_000)
   })
 
   test("preserves the Math.min clamp when the model output limit is lower", () => {
