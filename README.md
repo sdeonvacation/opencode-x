@@ -385,7 +385,7 @@ Active development pushing further ahead:
 
 ## Tech Stack
 
-- **Runtime**: Bun 1.3.11
+- **Runtime**: Bun 1.4.5
 - **Language**: TypeScript 5.8
 - **Framework**: Effect-ts 4.0.0-beta
 - **TUI**: Solid.js + @opentui
@@ -405,7 +405,7 @@ bun --cwd packages/opencode run build
 bun --cwd packages/opencode test --timeout 30000
 ```
 
-Requires Bun 1.3.11+.
+Requires Bun 1.4.5+.
 
 ---
 

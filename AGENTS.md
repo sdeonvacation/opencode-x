@@ -41,7 +41,7 @@ packages/opencode/src/
 
 ## Tech Stack
 
-Bun 1.3.11 | TypeScript 5.8 (tsgo) | Effect-ts 4.0-beta | @opentui/core+solid | AI SDK 6.x | SQLite+drizzle-orm | Turborepo+Bun workspaces | Logs: ~/.local/share/opencode/log
+Bun 1.4.5 | TypeScript 5.8 (tsgo) | Effect-ts 4.0-beta | @opentui/core+solid | AI SDK 6.x | SQLite+drizzle-orm | Turborepo+Bun workspaces | Logs: ~/.local/share/opencode/log
 
 ## Style
 
